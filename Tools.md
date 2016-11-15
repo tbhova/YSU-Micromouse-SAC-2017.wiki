@@ -18,3 +18,8 @@ Or download either [Git Kraken](https://www.gitkraken.com/download) or [Source T
 Upgrade pip after python install **python -m pip install --upgrade pip**
 
 Also install Platformio with **pip install -U platformio**
+
+# Arduino IDE
+Only used for serial monitor
+
+[Arduino](https://www.arduino.cc/download_handler.php?f=/arduino-1.6.12-windows.exe)
