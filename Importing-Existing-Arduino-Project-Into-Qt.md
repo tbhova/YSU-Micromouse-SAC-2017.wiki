@@ -27,7 +27,7 @@ Note: Do this twice for For the **Teensy** and **Tests** build configurations bo
 
 Correct the first part of the Build Directory
 
-I.E. Change **C:\Users\Tyler\workspace** to C:\Users\**UserName**\workspace (with your actual UserName)
+I.E. Change **C:\Users\Tyler\workspace** to C:\Users\***UserName***\workspace (with your actual UserName)
 
 ###Make Google Tests display correctly
 Switch to run tab (at the top in Projects)
