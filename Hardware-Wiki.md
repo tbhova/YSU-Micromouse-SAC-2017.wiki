@@ -1,0 +1,37 @@
+### **Motors**
+[250:1 Gearmotors](https://www.pololu.com/product/3055)
+250 motor revolutions = 1 output shaft revolution
+
+### **Encoders**
+[Magnetic Encoders](https://www.pololu.com/product/3081)
+12 Counts per revolution -> 3000 (250*12) counts per each wheel revolution
+
+### **Infrared Sensors**
+[Sharp Analog IR Sensor GP2Y0A21YK0F](https://www.pololu.com/product/136)
+High voltage = higher distance
+
+### **Motor Drivers**
+[Toshiba TB6612FNG](https://www.pololu.com/product/713)
+
+**Pin descriptions**
+PWMA is Motor A Speed
+AIN1 is Motor A Forward
+AIN2 is Motor A Reverse
+AO1 and AO2 go to the motor
+Same holds for motor B
+
+STBY must be placed high to enable the motors
+
+GND is 0V
+VCC is our logic voltage (5V)
+VMOT is battery voltage (11.1V)
+
+### **Microcontroller**
+[https://www.pjrc.com/store/teensy35.html](Teensy 3.5)
+[https://www.pjrc.com/teensy/pinout.html](Pinout) (Scroll down to Teensy 3.5)
+
+### **Chassis**
+[Zumo Chassis Kit](https://www.pololu.com/product/1418)
+
+**Wheelbase:** ?cm
+**Sprocket+Track Radius:** ?cm
