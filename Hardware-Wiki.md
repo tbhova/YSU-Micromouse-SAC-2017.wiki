@@ -7,7 +7,7 @@
 12 Counts per revolution -> 3000 (250*12) counts per each wheel revolution
 
 ### **Infrared Sensors**
-[Sharp Analog IR Sensor GP2Y0A21YK0F](https://www.pololu.com/product/136)
+[Sharp Analog IR Sensor GP2Y0A41SK0F](https://www.pololu.com/product/2464)
 High voltage = higher distance
 
 ### **Motor Drivers**
