@@ -35,3 +35,9 @@ VMOT is battery voltage (11.1V)
 
 **Wheelbase:** ?cm
 **Sprocket+Track Radius:** ?cm
+
+### **Batteries**
+[Turnigy 1500mAh 3S 20C](https://hobbyking.com/en_us/turnigy-1500mah-3s-20c-lipoly-pack-w-ec3-e-flite-compatible.html)
+
+### **BEC**
+[HobbyWing 12V to 5V BEC](https://www.amazon.com/gp/product/B008ZNWOYY/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
