@@ -48,14 +48,11 @@ We will need to include both the .h and .cpp files of your class.
 
 ```c++
 
-\#include <gtest/gtest.h>
+#include <gtest/gtest.h>
+#include <gmock/gmock-matchers.h>
 
-\#include <gmock/gmock-matchers.h>
-
-
-\#include "../../src/src/myclass.h"
-
-\#include "../../src/src/myclass.cpp"
+#include "../../src/src/myclass.h"
+#include "../../src/src/myclass.cpp"
 ``` 
 
 
