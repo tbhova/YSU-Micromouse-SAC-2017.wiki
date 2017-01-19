@@ -2,7 +2,7 @@
 
 # Create Header and Cpp Files
 These will be in the **src** subproject
-![add new class](https://github.com/wiki/tbhova/YSU-Micromouse-SAC-2017/qtAddNew.png)
+![add new class](https://raw.githubusercontent.com/wiki/tbhova/YSU-Micromouse-SAC-2017/qtAddNew.png)
 
 ### Add a Class to src project
 
