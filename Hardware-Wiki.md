@@ -12,6 +12,7 @@ High voltage = higher distance
 
 ### **Motor Drivers**
 [Toshiba TB6612FNG](https://www.pololu.com/product/713)
+[Hookup guide and pin descriptions]
 
 **Pin descriptions**
 PWMA is Motor A Speed
