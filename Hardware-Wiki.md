@@ -12,6 +12,7 @@ High voltage = higher distance
 
 ### **Motor Drivers**
 [Toshiba TB6612FNG](https://www.pololu.com/product/713)
+
 [Hookup guide and pin descriptions](https://learn.sparkfun.com/tutorials/tb6612fng-hookup-guide)
 
 **Pin descriptions**
