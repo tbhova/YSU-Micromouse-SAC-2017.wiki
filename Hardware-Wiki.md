@@ -30,6 +30,7 @@ VMOT is battery voltage (11.1V)
 
 ### **Microcontroller**
 [https://www.pjrc.com/store/teensy35.html](Teensy 3.5)
+
 [https://www.pjrc.com/teensy/pinout.html](Pinout) (Scroll down to Teensy 3.5)
 
 ### **Chassis**
