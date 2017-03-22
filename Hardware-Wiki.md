@@ -29,9 +29,9 @@ VCC is our logic voltage (5V)
 VMOT is battery voltage (11.1V)
 
 ### **Microcontroller**
-[https://www.pjrc.com/store/teensy35.html](Teensy 3.5)
+[Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 
-[https://www.pjrc.com/teensy/pinout.html](Pinout) (Scroll down to Teensy 3.5)
+[Pinout](https://www.pjrc.com/teensy/pinout.html) (Scroll down to Teensy 3.5)
 
 ### **Chassis**
 [Zumo Chassis Kit](https://www.pololu.com/product/1418)
