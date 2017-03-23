@@ -32,6 +32,7 @@ VMOT is battery voltage (11.1V)
 [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 
 [Pinout](https://www.pjrc.com/teensy/pinout.html) (Scroll down to Teensy 3.5)
+[Datasheet](https://www.pjrc.com/teensy/datasheets.html)
 
 ### **Chassis**
 [Zumo Chassis Kit](https://www.pololu.com/product/1418)
