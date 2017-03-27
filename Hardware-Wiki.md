@@ -37,8 +37,8 @@ VMOT is battery voltage (11.1V)
 ### **Chassis**
 [Zumo Chassis Kit](https://www.pololu.com/product/1418)
 
-**Wheelbase:** ?cm
-**Sprocket+Track Radius:** ?cm
+**Wheelbase:** 86cm
+**Sprocket+Track Diameter:** 39cm
 
 ### **Batteries**
 [Turnigy 1500mAh 3S 20C](https://hobbyking.com/en_us/turnigy-1500mah-3s-20c-lipoly-pack-w-ec3-e-flite-compatible.html)
