@@ -1,0 +1,13 @@
+# Purchases
+
+## Mandatory
+
+*
+
+## Beneficial
+
+*
+
+## Optional
+
+*
